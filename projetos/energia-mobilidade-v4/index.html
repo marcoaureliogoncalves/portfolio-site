@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Energia & Mobilidade V4 Executive — Edição 2027. Solução demonstrativa de Business Intelligence desenvolvida em Power BI.">
+    <title>Energia & Mobilidade | V4 Executive | Marco Aurélio Gonçalves</title>
+
+    <link rel="stylesheet" href="../../style.css">
+
+    <style>
+        .v4-galeria {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .v4-galeria figure {
+            margin: 0;
+        }
+
+        .v4-galeria img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.25s ease;
+        }
+
+        .v4-galeria img:hover {
+            transform: scale(1.02);
+        }
+
+        .v4-galeria figcaption {
+            text-align: center;
+            padding: 12px 0;
+            font-weight: 600;
+        }
+
+        .v4-documentacao {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .v4-documentacao a {
+            display: block;
+            padding: 18px;
+            border: 1px solid #64748b;
+            border-radius: 8px;
+            color: inherit;
+            text-decoration: none;
+            transition: background 0.25s ease;
+        }
+
+        .v4-documentacao a:hover {
+            background: rgba(14, 165, 233, 0.12);
+        }
+
+        .v4-documentacao small {
+            display: block;
+            margin-top: 8px;
+        }
+
+        .v4-capa {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .v4-tecnologias {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .v4-tecnologias span {
+            border: 1px solid #64748b;
+            border-radius: 6px;
+            padding: 8px 14px;
+        }
+
+        @media (max-width: 768px) {
+            .v4-galeria,
+            .v4-documentacao {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Energia &amp; Mobilidade</h1>
+    <p>V4 Executive — Edição 2027</p>
+    <p>Business Intelligence | Power BI | Inteligência Corporativa</p>
+</header>
+
+<nav class="menu">
+    <a href="../../index.html#inicio">Início</a>
+    <a href="../../index.html#projetos">Projetos</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#documentacao">Documentação</a>
+    <a href="../../index.html#contato">Contato</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Visão Geral do Projeto</h2>
+
+        <p>
+            Energia &amp; Mobilidade V4 Executive é uma solução
+            demonstrativa de Business Intelligence desenvolvida
+            para apoiar a gestão estratégica, comercial,
+            financeira e operacional de organizações com
+            múltiplas unidades de negócio.
+        </p>
+
+        <p>
+            O projeto contempla os segmentos de energia solar,
+            mobilidade elétrica, armazenamento de energia
+            e infraestrutura de recarga de veículos elétricos.
+        </p>
+
+        <p>
+            A solução reúne seis módulos analíticos integrados,
+            distribuídos em oito páginas, proporcionando uma
+            visão consolidada dos principais indicadores
+            de desempenho corporativo.
+        </p>
+
+        <p>
+            <strong>
+                Todos os dados utilizados são fictícios e
+                destinados exclusivamente à demonstração
+                profissional e ao portfólio.
+            </strong>
+        </p>
+
+        <a href="imagens/01_Inicio.png"
+           target="_blank" rel="noopener noreferrer">
+            <img class="v4-capa"
+                 src="imagens/01_Inicio.png"
+                 alt="Página inicial Energia e Mobilidade V4 Executive">
+        </a>
+    </section>
+
+    <section class="secao">
+        <h2>Tecnologias e Competências</h2>
+
+        <div class="v4-tecnologias">
+            <span>Microsoft Power BI</span>
+            <span>DAX</span>
+            <span>Power Query</span>
+            <span>Modelagem de Dados</span>
+            <span>Business Intelligence</span>
+            <span>Data Visualization</span>
+            <span>Indicadores de Desempenho</span>
+            <span>Visual Personalizado</span>
+        </div>
+    </section>
+
+    <section class="secao" id="galeria">
+        <h2>Galeria do Dashboard</h2>
+
+        <p>
+            Conheça as oito páginas da solução.
+            Clique nas imagens para visualizá-las em tamanho original.
+        </p>
+
+        <div class="v4-galeria">
+
+            <figure>
+                <a href="imagens/01_Inicio.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/01_Inicio.png"
+                         alt="Página inicial" loading="lazy">
+                </a>
+                <figcaption>01 — Página Inicial</figcaption>
+            </figure>
+
+            <figure>
+                <a href="imagens/02_Visao_Geral.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/02_Visao_Geral.png"
+                         alt="Visão geral" loading="lazy">
+                </a>
+                <figcaption>02 — Visão Geral</figcaption>
+            </figure>
+
+            <figure>
+                <a href="imagens/03_Produtos_e_Vendas.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/03_Produtos_e_Vendas.png"
+                         alt="Produtos e vendas" loading="lazy">
+                </a>
+                <figcaption>03 — Produtos e Vendas</figcaption>
+            </figure>
+
+            <figure>
+                <a href="imagens/04_Custos_e_Rentabilidade.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/04_Custos_e_Rentabilidade.png"
+                         alt="Custos e rentabilidade" loading="lazy">
+                </a>
+                <figcaption>04 — Custos e Rentabilidade</figcaption>
+            </figure>
+
+            <figure>
+                <a href="imagens/05_Clientes_e_Vendedores.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/05_Clientes_e_Vendedores.png"
+                         alt="Clientes e vendedores" loading="lazy">
+                </a>
+                <figcaption>05 — Clientes e Vendedores</figcaption>
+            </figure>
+
+            <figure>
+                <a href="imagens/06_Desempenho_por_Unidade.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/06_Desempenho_por_Unidade.png"
+                         alt="Desempenho por unidade" loading="lazy">
+                </a>
+                <figcaption>06 — Desempenho por Unidade</figcaption>
+            </figure>
+
+            <figure>
+                <a href="imagens/07_Analise_Estrategica.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/07_Analise_Estrategica.png"
+                         alt="Análise estratégica" loading="lazy">
+                </a>
+                <figcaption>07 — Análise Estratégica Corporativa</figcaption>
+            </figure>
+
+            <figure>
+                <a href="imagens/08_Sobre_o_Dashboard.png"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="imagens/08_Sobre_o_Dashboard.png"
+                         alt="Sobre o dashboard" loading="lazy">
+                </a>
+                <figcaption>08 — Sobre o Dashboard</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <section class="secao" id="documentacao">
+        <h2>Documentação Técnica</h2>
+
+        <p>
+            Consulte a documentação individual dos seis
+            módulos analíticos da V4 Executive.
+        </p>
+
+        <div class="v4-documentacao">
+
+            <a href="documentacao/01-visao-geral.pdf"
+               target="_blank" rel="noopener noreferrer">
+                <strong>01 — Visão Geral</strong>
+                <small>Consultar documentação em PDF</small>
+            </a>
+
+            <a href="documentacao/02-produtos-vendas.pdf"
+               target="_blank" rel="noopener noreferrer">
+                <strong>02 — Produtos e Vendas</strong>
+                <small>Consultar documentação em PDF</small>
+            </a>
+
+            <a href="documentacao/03-custos-rentabilidade.pdf"
+               target="_blank" rel="noopener noreferrer">
+                <strong>03 — Custos e Rentabilidade</strong>
+                <small>Consultar documentação em PDF</small>
+            </a>
+
+            <a href="documentacao/04-clientes-vendedores.pdf"
+               target="_blank" rel="noopener noreferrer">
+                <strong>04 — Clientes e Vendedores</strong>
+                <small>Consultar documentação em PDF</small>
+            </a>
+
+            <a href="documentacao/05-desempenho-unidades.pdf"
+               target="_blank" rel="noopener noreferrer">
+                <strong>05 — Desempenho por Unidade</strong>
+                <small>Consultar documentação em PDF</small>
+            </a>
+
+            <a href="documentacao/06-analise-estrategica.pdf"
+               target="_blank" rel="noopener noreferrer">
+                <strong>06 — Análise Estratégica</strong>
+                <small>Consultar documentação em PDF</small>
+            </a>
+
+        </div>
+    </section>
+
+    <!--
+        Espaco reservado para futura incorporacao
+        do relatorio interativo do Power BI.
+    -->
+
+    <section class="secao">
+        <h2>Desenvolvimento</h2>
+
+        <p><strong>Marco Aurélio Gonçalves</strong></p>
+
+        <p>
+            Tecnologia da Informação | Business Intelligence |
+            Análise de Dados | Soluções Corporativas
+        </p>
+
+        <a href="../../index.html#projetos"
+           class="botao-projeto">
+            Voltar aos projetos
+        </a>
+    </section>
+
+</main>
+
+<script src="../../script.js"></script>
+
+</body>
+</html>
