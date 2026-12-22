@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", function () {
     const imagens = Array.from(
-        document.querySelectorAll(".galeria-dashboard img")
+        document.querySelectorAll(".galeria-dashboard img, .v4-galeria img")
     );
 
     if (imagens.length === 0) return;
